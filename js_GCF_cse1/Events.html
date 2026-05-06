@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="pageLoaded()">
+    <h2 onmouseover="hoverTitle(this)" onmouseout="onMouseOutTitle(this)"> JavaScript Events Handling Demo</h2>
+    <form action="">
+        Username: <input type="text" id="name" placeholder="Enter your name" onfocus="onfocusField(this)" onblur="onblurField(this)" onkeyup="onkeyupField(this)" onblur="blurField(this)" onkeyup="showLength(this)"><br>
+        <span id="msg"></span><br>
+    </form>
+    <script>
+function pageLoaded() {
+alert("Welcome to JavaScript Events Handling Demo! page loaded successfully.");
+ }
+function hoverTitle(element) {
+    element.style.color = "blue";
+    element.style.fontWeight = "bold";    
+}
+function onMouseOutTitle(element) {
+    element.style.color = "";
+    element.style.fontWeight = "";
+}
+function onfocusField(element) {
+    element.style.backgroundColor = "lightblue";
+}
+function onblurField(element) {
+    element.style.backgroundColor = "White";
+}
+function onkeyupField(element) {
+    document.getElementById("msg").innerText = "Length: " + element.value.length;
+}
+function onketupField(element) {
+    document.getElementById("msg").innerText = "Length: " + element.value.length;
+}
+    </script>
+    <!--  feature                      concept
+    pageLoaded()                  onload event  
+    Input Highlight               onfocus and onblur events
+    Live type display             oninput event
+    Restrict input to numbers     onkeypress event
+    dropdown change alert         onchange event
+    Button click alert             onclick always written in input tag
+    Hover effect                    onmouseover and onmouseout events
+    From Vaidation & Submit                   onsubmit event-->
+
+</body>
+    
+
+</html>
